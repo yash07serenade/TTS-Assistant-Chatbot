@@ -1,8 +1,11 @@
 // Chatbot_Assistant.cpp.cpp : This file contains the 'main' function. Program execution begins and ends there.
 
 # include<iostream>
+<<<<<<< HEAD
 #include <iomanip>
 #include <sstream>
+=======
+>>>>>>> dd284189cd08bf26c092ae8185b5fdd33b593949
 #include <fstream>
 # include<string>
 # include<algorithm>
@@ -41,7 +44,11 @@ bool InitializeVoice()
         IID_ISpVoice,
         (void**)&pVoice);
 
+<<<<<<< HEAD
    // cout << "HRESULT = " << hex << hr << endl;
+=======
+    cout << "HRESULT = " << hex << hr << endl;
+>>>>>>> dd284189cd08bf26c092ae8185b5fdd33b593949
 
     return SUCCEEDED(hr);
 }
@@ -125,10 +132,16 @@ public:
         transform(owner_name.begin(), owner_name.end(),
             owner_name.begin(), ::tolower);
 
+<<<<<<< HEAD
         if (owner_name == "its groupgpt" ||
             owner_name == "groupgpt" ||
 			owner_name == "xoxo" ||
             owner_name == "i am groupgpt")
+=======
+        if (owner_name == "its yash" ||
+            owner_name == "yash" ||
+            owner_name == "i am yash")
+>>>>>>> dd284189cd08bf26c092ae8185b5fdd33b593949
         {
             cout << "hii ... Tell me what's in your mind?" << endl;
             Speak("oh hii  Now tell me what's in your mind.");
@@ -248,18 +261,25 @@ public:
                 return "Weather description is missing.";
             }
 
+<<<<<<< HEAD
             float temperature =
                 weather["main"]["temp"].get<double>();
 
             float feelsLike =
-                weather["main"]["feels_like"].get<double>();
+=======
+            double temperature =
+    weather["main"]["temp"].get<double>();
 
-            int humidity =
-                weather["main"]["humidity"].get<int>();
+double feelsLike =
+    weather["main"]["feels_like"].get<double>();
 
-            string description =
-                weather["weather"][0]["description"].get<string>();
+int humidity =
+    weather["main"]["humidity"].get<int>();
 
+string description =
+    weather["weather"][0]["description"].get<string>();
+
+<<<<<<< HEAD
             ostringstream output;
 
             output << fixed << setprecision(0);
@@ -272,6 +292,18 @@ public:
                 << humidity << " percent.";
 
             return output.str();
+=======
+            return "Today's weather in " + city +
+                " is " +
+                to_string(temperature) +
+                " degree Celsius with " +
+                description +
+                ". Feels like " +
+                to_string(feelsLike) +
+                " degree Celsius. Humidity is " +
+                to_string(humidity) +
+                " percent.";
+>>>>>>> dd284189cd08bf26c092ae8185b5fdd33b593949
         }
         catch (const json::exception& e)
         {
@@ -391,31 +423,53 @@ public:
 
     void Name()
     {
+<<<<<<< HEAD
         cout << "I am your personal assistant\n";
         Speak("i am your personal assistant");
+=======
+        cout << "i am hinata your personal assistant\n";
+        Speak("i am hinata your personal assistant");
+>>>>>>> dd284189cd08bf26c092ae8185b5fdd33b593949
     }
 
     void Age()
     {
+<<<<<<< HEAD
         cout << "I am a personal assistant, so i don't have an age\n";
+=======
+        cout << "i am a personal assistant, so i don't have an age\n";
+>>>>>>> dd284189cd08bf26c092ae8185b5fdd33b593949
         Speak("i am a personal assistant, so i don't have an age");
     }
 
     void Gender()
     {
+<<<<<<< HEAD
         cout << "I am a assistent, I have not define gender However you make me like a female\n";
+=======
+        cout << "i am a assistent, I have not define gender However you make me like a female\n";
+>>>>>>> dd284189cd08bf26c092ae8185b5fdd33b593949
         Speak("i am a assistent, I have not define gender However you make me like a female");
     }
 
     void FavoriteColor()
     {
+<<<<<<< HEAD
         cout << "I am a assistent,there no one favourite However thinking like human it is pink\n";
         Speak("I am a assistent,there no one favourite However thinking like human it is pink");
+=======
+        cout << "i am a assistent,there no one favourite However thinking like human it is pink\n";
+        Speak("i am a assistent,there no one favourite However thinking like human it is pink");
+>>>>>>> dd284189cd08bf26c092ae8185b5fdd33b593949
     }
 
     void FavoriteFood()
     {
+<<<<<<< HEAD
         cout << "ohh,The reality is I am a AI assistent, so don't have any favorite food, but i thought chocolate is too delicious\n";
+=======
+        cout << "ohh,THe reality is I am a AI assistent, so don't have any favorite food, but i thought chocolate is too delicious\n";
+>>>>>>> dd284189cd08bf26c092ae8185b5fdd33b593949
         Speak("ohh,The reality is I am a AI assistent, so don't have any favorite food, but i thought chocolate is too delicious");
     }
 
@@ -479,9 +533,20 @@ int main()
 
         if (user_input == "hello" || user_input == "hii" || user_input == "hay" || user_input == "hlw" || user_input == "hlo"
             || user_input == "hi" || user_input == "hellow" || user_input == "hii" || user_input == "hiii" ||
+<<<<<<< HEAD
             user_input == "hiiii" || user_input == "hiiiii" || user_input == "hiiiiii" || user_input == "hiiiiiii") {
             cout << "hey dear, how can i help you \n";
             Speak("hey dear, how can i help you");
+=======
+            user_input == "hiiii" || user_input == "hiiiii" || user_input == "hiiiiii" || user_input == "hiiiiiii"
+            || user_input == "hiiiiiiii" || user_input == "hiiiiiiiii" || user_input == "hiiiiiiiiii" || user_input == "hiiiiiiiiiii"
+            || user_input == "hiiiiiiiiiiii" || user_input == "hiiiiiiiiiiiii" || user_input == "hiiiiiiiiiiiiii" || user_input == "hiiiiiiiiiiiiiii"
+            || user_input == "hiiiiiiiiiiiiiiii" || user_input == "hiiiiiiiiiiiiiiiii" || user_input == "hiiiiiiiiiiiiiiiiii" || user_input == "hiiiiiiiiiiiiiiiiiii"
+            || user_input == "hlo hinata" || user_input == "hii hinata" || user_input == "hello hinata" || user_input == "hay hinata" || user_input == "hlw hinata"
+            || user_input == "hi hinata") {
+            cout << "hay dear, how can i halp you \n";
+            Speak("hay dear, how can i halp you");
+>>>>>>> dd284189cd08bf26c092ae8185b5fdd33b593949
 
         }
         else if (user_input == "break" || user_input == "stop" || user_input == "exit") {
@@ -541,8 +606,11 @@ int main()
             memoryHandler.AskToRemember();
         }
         else if (user_input == "show my memories" ||
+<<<<<<< HEAD
 			user_input == "show my memory" ||
 			user_input == "show me memories" ||
+=======
+>>>>>>> dd284189cd08bf26c092ae8185b5fdd33b593949
             user_input == "show memory" ||
             user_input == "what do you remember")
         {
