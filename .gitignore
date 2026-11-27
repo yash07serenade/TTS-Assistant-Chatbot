@@ -1,7 +1,37 @@
+# Visual Studio
 .vs/
-x64/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+
+# Build folders
 Debug/
 Release/
-*.vcxproj.user
-*.suo
-*.user
+x64/
+x86/
+bin/
+obj/
+out/
+
+# Generated files
+**/Generated Files/
+*.xbf
+*.pdb
+*.ilk
+*.obj
+*.pch
+*.idb
+
+# NuGet packages
+packages/
+
+# Visual Studio cache
+ipch/
+*.VC.db
+*.VC.VC.opendb
+
+# Application packages
+AppPackages/
+BundleArtifacts/
